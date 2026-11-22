@@ -1,0 +1,43 @@
+<?php
+
+// Indonesian messages for the rules used in this app. Rules missing here fall back to English.
+return [
+    'accepted' => ':Attribute harus disetujui.',
+    'after' => ':Attribute harus setelah :date.',
+    'after_or_equal' => ':Attribute harus sama dengan atau setelah :date.',
+    'alpha_dash' => ':Attribute hanya boleh berisi huruf, angka, tanda hubung, dan garis bawah.',
+    'array' => ':Attribute harus berupa daftar.',
+    'between' => ['numeric' => ':Attribute harus antara :min dan :max.'],
+    'boolean' => ':Attribute harus bernilai ya atau tidak.',
+    'date' => ':Attribute bukan tanggal yang valid.',
+    'date_format' => 'Format :attribute tidak valid.',
+    'distinct' => ':Attribute memiliki nilai ganda.',
+    'email' => ':Attribute harus berupa alamat email yang valid.',
+    'exists' => ':Attribute yang dipilih tidak valid.',
+    'image' => ':Attribute harus berupa gambar.',
+    'in' => ':Attribute yang dipilih tidak valid.',
+    'integer' => ':Attribute harus berupa angka bulat.',
+    'lte' => ['numeric' => ':Attribute tidak boleh lebih dari :value.'],
+    'max' => [
+        'array' => ':Attribute maksimal :max item.',
+        'file' => ':Attribute maksimal :max kilobyte.',
+        'numeric' => ':Attribute maksimal :max.',
+        'string' => ':Attribute maksimal :max karakter.',
+    ],
+    'mimes' => ':Attribute harus berformat: :values.',
+    'min' => [
+        'numeric' => ':Attribute minimal :min.',
+        'string' => ':Attribute minimal :min karakter.',
+    ],
+    'numeric' => ':Attribute harus berupa angka.',
+    'password' => ['min' => ':Attribute minimal :min karakter.'],
+    'regex' => 'Format :attribute tidak valid.',
+    'required' => ':Attribute wajib diisi.',
+    'required_if' => ':Attribute wajib diisi.',
+    'required_unless' => ':Attribute wajib diisi.',
+    'size' => ['array' => ':Attribute harus berisi :size item.'],
+    'string' => ':Attribute harus berupa teks.',
+    'unique' => ':Attribute sudah digunakan.',
+    'uploaded' => ':Attribute gagal diunggah.',
+    'attributes' => [],
+];
